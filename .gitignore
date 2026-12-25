@@ -1,0 +1,26 @@
+# build intermediates (release binaries in build/ are committed)
+build/*.obj
+build/*.pdb
+build/*.new
+build/*.strip
+shield/_ocean_section.tmp
+shield/*.new
+shield/*.strip
+
+# python
+__pycache__/
+*.pyc
+
+# local artifacts, dumps and scratch analysis (never publish samples)
+analysis/vm_artifacts/
+analysis/typical_*.txt
+analysis/strings_probe.txt
+analysis/parse_typical.py
+analysis/slice_typical.py
+vmtest/ocean_vmtest.log
+
+# local certs / keys
+*.pfx
+*.cer
+*.pvk
+*.key
